@@ -1,0 +1,407 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.47,0:00:09.47,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:00:12.02,0:00:13.44,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:00:13.52,0:00:15.02,Default,,0,0,0,,-[roars]\N-[Shakila grunts]
+Dialogue: 0,0:00:17.77,0:00:20.11,Default,,0,0,0,,-[roars]\N-[Hoagie grunts]
+Dialogue: 0,0:00:21.36,0:00:25.16,Default,,0,0,0,,[groans] Hey, word of advice: next time\Nyou're gonna free a demon, don't!
+Dialogue: 0,0:00:25.91,0:00:29.12,Default,,0,0,0,,I'm kidding, we're not gonna live\Nlong enough to do this again.
+Dialogue: 0,0:00:30.20,0:00:32.87,Default,,0,0,0,,[growls, grunts]
+Dialogue: 0,0:00:32.95,0:00:35.62,Default,,0,0,0,,That demon must have killed my brother.
+Dialogue: 0,0:00:35.71,0:00:38.13,Default,,0,0,0,,This just became a revenge mission.
+Dialogue: 0,0:00:38.21,0:00:39.46,Default,,0,0,0,,Shak, wait!
+Dialogue: 0,0:00:40.00,0:00:42.67,Default,,0,0,0,,-[demon growls]\N-[grunts]
+Dialogue: 0,0:00:43.59,0:00:45.34,Default,,0,0,0,,[Shakila grunts]
+Dialogue: 0,0:00:46.13,0:00:47.42,Default,,0,0,0,,[roars]
+Dialogue: 0,0:00:49.18,0:00:51.68,Default,,0,0,0,,-Jayce? Jayce, is that you?\N-[demon panting]
+Dialogue: 0,0:00:54.64,0:00:56.02,Default,,0,0,0,,[roars]
+Dialogue: 0,0:00:59.06,0:01:02.27,Default,,0,0,0,,Oh, her brother's a demon.\NMaybe she could have mentioned that!
+Dialogue: 0,0:01:02.36,0:01:05.16,Default,,0,0,0,,She didn't know. That monster was a human.
+Dialogue: 0,0:01:06.86,0:01:10.11,Default,,0,0,0,,Stop, Jay. It's me, Shakila.
+Dialogue: 0,0:01:10.70,0:01:13.29,Default,,0,0,0,,[growls, grunts]
+Dialogue: 0,0:01:14.37,0:01:16.71,Default,,0,0,0,,[demon grunting]
+Dialogue: 0,0:01:16.79,0:01:20.84,Default,,0,0,0,,Hey, I got an idea. Let's run away\Nand pretend this never happened.
+Dialogue: 0,0:01:20.92,0:01:23.88,Default,,0,0,0,,-We're trapped on a boat.\N-I can swim.
+Dialogue: 0,0:01:24.59,0:01:26.84,Default,,0,0,0,,[demon grunting]
+Dialogue: 0,0:01:26.93,0:01:31.06,Default,,0,0,0,,If we don't do something, he won't stop\Nuntil we're blasted to pieces.
+Dialogue: 0,0:01:31.93,0:01:32.85,Default,,0,0,0,,[demon grunts]
+Dialogue: 0,0:01:34.43,0:01:37.52,Default,,0,0,0,,So, everyone's ignoring\Nmy "run and swim" plan?
+Dialogue: 0,0:01:37.60,0:01:39.52,Default,,0,0,0,,Cool, why stay alive?
+Dialogue: 0,0:01:39.60,0:01:40.85,Default,,0,0,0,,[Daniel grunts]
+Dialogue: 0,0:01:40.94,0:01:43.53,Default,,0,0,0,,[demon and Daniel grunting]
+Dialogue: 0,0:01:44.86,0:01:46.28,Default,,0,0,0,,[demon] Huh?
+Dialogue: 0,0:01:46.36,0:01:47.57,Default,,0,0,0,,Oh.
+Dialogue: 0,0:01:47.65,0:01:48.69,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:01:50.53,0:01:53.70,Default,,0,0,0,,[demon heavy breathing]
+Dialogue: 0,0:01:55.50,0:01:58.25,Default,,0,0,0,,[growling]
+Dialogue: 0,0:01:58.33,0:02:00.33,Default,,0,0,0,,[opening theme plays]
+Dialogue: 0,0:02:06.46,0:02:08.25,Default,,0,0,0,,[opening theme ends]
+Dialogue: 0,0:02:08.34,0:02:10.47,Default,,0,0,0,,[gasps] Did it hit him? Is it gross?
+Dialogue: 0,0:02:10.55,0:02:12.55,Default,,0,0,0,,[grunts] It's totally gross, right?
+Dialogue: 0,0:02:14.31,0:02:16.27,Default,,0,0,0,,[demon heavy breathing]
+Dialogue: 0,0:02:20.02,0:02:22.27,Default,,0,0,0,,[mystical music plays]
+Dialogue: 0,0:02:26.48,0:02:28.32,Default,,0,0,0,,-[metal clanks]\N-[Jayce panting]
+Dialogue: 0,0:02:30.36,0:02:32.53,Default,,0,0,0,,Whoa! What is even up right now?
+Dialogue: 0,0:02:32.62,0:02:35.58,Default,,0,0,0,,Am I… still on the Alchemists' ship?
+Dialogue: 0,0:02:35.66,0:02:37.29,Default,,0,0,0,,[Shakila] Jayce! [chuckles]
+Dialogue: 0,0:02:37.95,0:02:39.29,Default,,0,0,0,,Who…
+Dialogue: 0,0:02:40.58,0:02:41.91,Default,,0,0,0,,Shakila?
+Dialogue: 0,0:02:43.84,0:02:45.26,Default,,0,0,0,,-[Shakila grunts]\N-Oh.
+Dialogue: 0,0:02:46.00,0:02:48.50,Default,,0,0,0,,You grew, like, three feet.
+Dialogue: 0,0:02:49.84,0:02:53.51,Default,,0,0,0,,Yeah, that's what happens\Nwhen you don't see someone for years.
+Dialogue: 0,0:02:53.60,0:02:56.52,Default,,0,0,0,,At least I didn't grow horns, weirdo.
+Dialogue: 0,0:02:56.60,0:03:00.06,Default,,0,0,0,,I can't believe you're here.\NThis is too dangerous a place for you.
+Dialogue: 0,0:03:00.14,0:03:03.23,Default,,0,0,0,,I had to come. I missed you so much.
+Dialogue: 0,0:03:03.73,0:03:05.73,Default,,0,0,0,,We've got a lot to catch up on, Shak.
+Dialogue: 0,0:03:06.82,0:03:08.99,Default,,0,0,0,,Ow! What the-- Why?
+Dialogue: 0,0:03:09.07,0:03:10.57,Default,,0,0,0,,You could have gotten killed.
+Dialogue: 0,0:03:10.65,0:03:13.86,Default,,0,0,0,,How'd you know giving him that hammer\Nwould make him norm-core?
+Dialogue: 0,0:03:13.95,0:03:15.99,Default,,0,0,0,,Family totems, Hoag, remember?
+Dialogue: 0,0:03:16.08,0:03:18.75,Default,,0,0,0,,I made a quick calculation\Nit would work for Jayce.
+Dialogue: 0,0:03:18.83,0:03:21.17,Default,,0,0,0,,Calculation? You mean wild guess.
+Dialogue: 0,0:03:21.25,0:03:22.79,Default,,0,0,0,,Wild guess that worked.
+Dialogue: 0,0:03:22.87,0:03:26.12,Default,,0,0,0,,I'm Jaisukh Chinda.\NCouldn't really introduce myself before.
+Dialogue: 0,0:03:26.21,0:03:29.09,Default,,0,0,0,,No, you were a little busy\Ntrying to blast our heads off.
+Dialogue: 0,0:03:29.17,0:03:31.05,Default,,0,0,0,,I'm Hoagie. Daniel's my sidekick.
+Dialogue: 0,0:03:31.13,0:03:35.43,Default,,0,0,0,,Daniel Spellbound.\NI'm, uh, kind of a big fan.
+Dialogue: 0,0:03:35.51,0:03:39.10,Default,,0,0,0,,[scoffs] Rescued by a Spellbound. Nice.
+Dialogue: 0,0:03:39.18,0:03:41.35,Default,,0,0,0,,Sorry about the bad first impression.
+Dialogue: 0,0:03:41.43,0:03:44.98,Default,,0,0,0,,I guess being trapped in a Soul Box\Nkind of demonizes a guy.
+Dialogue: 0,0:03:45.06,0:03:49.40,Default,,0,0,0,,Now it's time I do something\NI've been waiting years for.
+Dialogue: 0,0:03:49.48,0:03:53.40,Default,,0,0,0,,Ooh, the old "vengeance on the enemies\Nwho imprisoned you"?
+Dialogue: 0,0:03:53.99,0:03:55.62,Default,,0,0,0,,I really got to pee.
+Dialogue: 0,0:03:57.33,0:03:58.50,Default,,0,0,0,,[zipper opens]
+Dialogue: 0,0:03:58.58,0:04:01.04,Default,,0,0,0,,-[water falling]\N-[Jayce groans, sighs]
+Dialogue: 0,0:04:01.12,0:04:03.12,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:04:06.79,0:04:11.71,Default,,0,0,0,,Shak, seriously, how'd you know the thing\NI wanted most while I was locked up
+Dialogue: 0,0:04:11.80,0:04:13.18,Default,,0,0,0,,was Halloween candy?
+Dialogue: 0,0:04:13.26,0:04:16.26,Default,,0,0,0,,Because it's the thing\Nyou always wanted most.
+Dialogue: 0,0:04:16.34,0:04:20.05,Default,,0,0,0,,I keep some on me\Nbecause I never lost hope I'd find you.
+Dialogue: 0,0:04:20.14,0:04:22.56,Default,,0,0,0,,That why all\Nthe peanut butter cups are missing?
+Dialogue: 0,0:04:22.64,0:04:25.31,Default,,0,0,0,,Well, you were gone a long time.
+Dialogue: 0,0:04:27.06,0:04:29.52,Default,,0,0,0,,[Shakila and Jayce laugh]
+Dialogue: 0,0:04:29.61,0:04:32.15,Default,,0,0,0,,I see your new form comes with new powers.
+Dialogue: 0,0:04:32.24,0:04:35.24,Default,,0,0,0,,Glad to see\Nthere's an upside to turning so ugly.
+Dialogue: 0,0:04:35.95,0:04:38.12,Default,,0,0,0,,How did you end up\Nin that Soul Box anyway?
+Dialogue: 0,0:04:38.20,0:04:41.54,Default,,0,0,0,,I was tracking a thing\Ncalled "The Coffer of Spellbounds."
+Dialogue: 0,0:04:41.62,0:04:44.87,Default,,0,0,0,,Wait, wait, wait. Hold on.\NAre you being real right now?
+Dialogue: 0,0:04:44.96,0:04:47.38,Default,,0,0,0,,Is that why my family\Nis all over your walls?
+Dialogue: 0,0:04:47.46,0:04:48.30,Default,,0,0,0,,Your family?
+Dialogue: 0,0:04:48.38,0:04:50.88,Default,,0,0,0,,[chomping, swallowing]
+Dialogue: 0,0:04:50.96,0:04:52.63,Default,,0,0,0,,We were inside your hideout,
+Dialogue: 0,0:04:52.71,0:04:55.63,Default,,0,0,0,,and it kind of looked like\Nyou had a Daniel obsession.
+Dialogue: 0,0:04:56.47,0:04:59.81,Default,,0,0,0,,No, the OG Spellbounds.\NYou don't know them?
+Dialogue: 0,0:04:59.89,0:05:02.18,Default,,0,0,0,,My dad never told me\Nabout other Spellbounds.
+Dialogue: 0,0:05:02.77,0:05:06.02,Default,,0,0,0,,The Spellbounds were like\Nold-school knights.
+Dialogue: 0,0:05:06.56,0:05:09.27,Default,,0,0,0,,Their temple is hidden\Nhere in the Bermuda Triangle.
+Dialogue: 0,0:05:09.36,0:05:12.82,Default,,0,0,0,,One problem:\NI wasn't the only one looking for it.
+Dialogue: 0,0:05:12.90,0:05:17.24,Default,,0,0,0,,Let me guess who else was.\NRhymes with "Wiktor Walbright"?
+Dialogue: 0,0:05:17.82,0:05:19.45,Default,,0,0,0,,You know Viktor Albright?
+Dialogue: 0,0:05:19.53,0:05:22.28,Default,,0,0,0,,That fool's Alchemist locked me\Nin the Soul Box.
+Dialogue: 0,0:05:22.37,0:05:24.37,Default,,0,0,0,,Now I'm stuck with permanent horn hair.
+Dialogue: 0,0:05:25.04,0:05:27.88,Default,,0,0,0,,Oh, he'd better hope we never cross paths.
+Dialogue: 0,0:05:28.75,0:05:30.42,Default,,0,0,0,,A pretty low chance of that,
+Dialogue: 0,0:05:30.50,0:05:33.38,Default,,0,0,0,,since his status update\Nis currently "dead."
+Dialogue: 0,0:05:34.30,0:05:35.80,Default,,0,0,0,,Wow, I missed a lot.
+Dialogue: 0,0:05:35.88,0:05:38.42,Default,,0,0,0,,I bet Primus Thomas is thrilled\Nabout that.
+Dialogue: 0,0:05:40.35,0:05:42.10,Default,,0,0,0,,We really have to catch up.
+Dialogue: 0,0:05:42.18,0:05:44.77,Default,,0,0,0,,Hey, I'd love to talk more,\Nbut we don't have time.
+Dialogue: 0,0:05:44.85,0:05:46.56,Default,,0,0,0,,Jayce, you owe us an Untrackable.
+Dialogue: 0,0:05:47.31,0:05:48.85,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:05:49.77,0:05:50.73,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:05:50.81,0:05:54.61,Default,,0,0,0,,If you're looking for an Untrackable,\Nsounds like someone got rejousted.
+Dialogue: 0,0:05:54.69,0:05:55.94,Default,,0,0,0,,Something like that.
+Dialogue: 0,0:05:56.03,0:05:58.57,Default,,0,0,0,,We got to get back to NYC,\Nlike, immediately.
+Dialogue: 0,0:05:58.65,0:06:00.90,Default,,0,0,0,,-We're not going to New York.\N-[spits]
+Dialogue: 0,0:06:00.99,0:06:04.33,Default,,0,0,0,,Yes, we are.\NWe gotta get that Untrackable there.
+Dialogue: 0,0:06:04.41,0:06:08.71,Default,,0,0,0,,Because as much as I love being a pig,\NI hate everything about it.
+Dialogue: 0,0:06:08.79,0:06:10.58,Default,,0,0,0,,You weren't always a magical pig?
+Dialogue: 0,0:06:10.67,0:06:12.80,Default,,0,0,0,,You weren't always a demon guy?
+Dialogue: 0,0:06:12.88,0:06:14.80,Default,,0,0,0,,[chuckles] Touché.
+Dialogue: 0,0:06:14.88,0:06:17.34,Default,,0,0,0,,You'll get your Untrackable, trust me.
+Dialogue: 0,0:06:17.42,0:06:20.26,Default,,0,0,0,,But I came to the Bermuda Triangle\Nfor a reason.
+Dialogue: 0,0:06:20.34,0:06:21.88,Default,,0,0,0,,I have to finish my mission.
+Dialogue: 0,0:06:22.47,0:06:27.64,Default,,0,0,0,,Uh, your mission got you trapped\Nas a demon in a box with a full bladder.
+Dialogue: 0,0:06:27.73,0:06:29.11,Default,,0,0,0,,You want to keep at it?
+Dialogue: 0,0:06:29.19,0:06:30.73,Default,,0,0,0,,Just come home, Jay.
+Dialogue: 0,0:06:30.81,0:06:33.23,Default,,0,0,0,,You've wasted\Ntoo many years on this already.
+Dialogue: 0,0:06:33.90,0:06:35.32,Default,,0,0,0,,All those years.
+Dialogue: 0,0:06:35.40,0:06:38.86,Default,,0,0,0,,This sacrifice,\Nit has to be worth something.
+Dialogue: 0,0:06:39.49,0:06:41.37,Default,,0,0,0,,I can't give up when I'm so close.
+Dialogue: 0,0:06:41.45,0:06:45.08,Default,,0,0,0,,Whoa, sorry. We're out.\NThis was never part of our deal.
+Dialogue: 0,0:06:45.58,0:06:46.96,Default,,0,0,0,,Daniel, I get you.
+Dialogue: 0,0:06:47.04,0:06:49.67,Default,,0,0,0,,You need an Untrackable\Nto be a Tracker again.
+Dialogue: 0,0:06:49.75,0:06:52.55,Default,,0,0,0,,Yep, that's the point.\NBeing a Tracker is an honor.
+Dialogue: 0,0:06:53.13,0:06:55.38,Default,,0,0,0,,Of course it is. But think bigger.
+Dialogue: 0,0:06:55.46,0:06:57.75,Default,,0,0,0,,This coffer is your namesake.
+Dialogue: 0,0:06:57.84,0:07:01.26,Default,,0,0,0,,You pull up with that\Nand the long-lost Jayce Chinda in tow?
+Dialogue: 0,0:07:01.34,0:07:04.43,Default,,0,0,0,,[scoffs] You'll be like\Nthe next Tracker superstar.
+Dialogue: 0,0:07:04.51,0:07:06.26,Default,,0,0,0,,You're gonna let someone else
+Dialogue: 0,0:07:06.35,0:07:08.89,Default,,0,0,0,,get into the Temple of the Spellbounds\Nbefore you?
+Dialogue: 0,0:07:08.98,0:07:13.07,Default,,0,0,0,,What's this dumb coffer even do\Nthat it's so important?
+Dialogue: 0,0:07:13.15,0:07:16.03,Default,,0,0,0,,It's like a treasure chest\Nfrom the Golden Age.
+Dialogue: 0,0:07:16.11,0:07:19.32,Default,,0,0,0,,It contains the entirety\Nof the Spellbounds' ancient magic.
+Dialogue: 0,0:07:19.40,0:07:22.36,Default,,0,0,0,,No one's even seen it\Nsince before there was a Primus.
+Dialogue: 0,0:07:22.45,0:07:25.49,Default,,0,0,0,,Then it sounds to me\Nlike it can stay hidden a while longer.
+Dialogue: 0,0:07:25.58,0:07:27.50,Default,,0,0,0,,Well, count me in.
+Dialogue: 0,0:07:28.20,0:07:30.74,Default,,0,0,0,,I mean… I got to see this.
+Dialogue: 0,0:07:30.83,0:07:33.25,Default,,0,0,0,,It's literally got my name all over it.
+Dialogue: 0,0:07:35.75,0:07:36.67,Default,,0,0,0,,[groans]
+Dialogue: 0,0:07:36.75,0:07:37.79,Default,,0,0,0,,You won't regret it.
+Dialogue: 0,0:07:37.88,0:07:41.18,Default,,0,0,0,,I've got the tool we need\Nto get where the coffer's hidden.
+Dialogue: 0,0:07:41.26,0:07:43.18,Default,,0,0,0,,And you'll love this part.
+Dialogue: 0,0:07:43.26,0:07:45.26,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:07:51.06,0:07:53.69,Default,,0,0,0,,This guy's a legend, Hoagie.\NIt's gonna be worth it.
+Dialogue: 0,0:07:53.77,0:07:56.61,Default,,0,0,0,,Easy for you to say.\NYou still have opposable thumbs.
+Dialogue: 0,0:08:00.11,0:08:03.45,Default,,0,0,0,,[mystical music plays]
+Dialogue: 0,0:08:05.99,0:08:07.74,Default,,0,0,0,,[big blast]
+Dialogue: 0,0:08:10.41,0:08:11.91,Default,,0,0,0,,Did not see that coming.
+Dialogue: 0,0:08:12.58,0:08:14.67,Default,,0,0,0,,[scoffs] I knew it was still close.
+Dialogue: 0,0:08:15.25,0:08:17.96,Default,,0,0,0,,What? Your necklace?\NThat thing come in puka shell?
+Dialogue: 0,0:08:18.04,0:08:20.50,Default,,0,0,0,,Jayce, are you sure you're okay?
+Dialogue: 0,0:08:20.59,0:08:22.59,Default,,0,0,0,,-[Shakila yelps]\N-[Hoagie groans]
+Dialogue: 0,0:08:42.78,0:08:45.12,Default,,0,0,0,,Welcome to Isola Peroledi.
+Dialogue: 0,0:08:45.20,0:08:46.58,Default,,0,0,0,,The hidden island.
+Dialogue: 0,0:08:48.82,0:08:50.82,Default,,0,0,0,,[upbeat music plays]
+Dialogue: 0,0:08:56.12,0:08:59.25,Default,,0,0,0,,[chuckles] Yes!\NThis is exactly as I imagined.
+Dialogue: 0,0:08:59.96,0:09:02.84,Default,,0,0,0,,Can't you just feel it?\NOh! The air's electric.
+Dialogue: 0,0:09:05.01,0:09:08.22,Default,,0,0,0,,Sure, I always wanted\Nto visit a luxury island resort.
+Dialogue: 0,0:09:08.30,0:09:10.09,Default,,0,0,0,,How many stars was this one rated?
+Dialogue: 0,0:09:15.14,0:09:17.31,Default,,0,0,0,,-[yelps]\N-[Shakila chuckles]
+Dialogue: 0,0:09:17.40,0:09:19.19,Default,,0,0,0,,Eyes on the road, Spellbound.
+Dialogue: 0,0:09:19.98,0:09:23.53,Default,,0,0,0,,I'd love this island adventure\Nif it wasn't for the company.
+Dialogue: 0,0:09:23.61,0:09:26.20,Default,,0,0,0,,What? Shak likes you. I think.
+Dialogue: 0,0:09:26.70,0:09:30.04,Default,,0,0,0,,She has good taste.\NNot sure if it runs in the family.
+Dialogue: 0,0:09:30.12,0:09:33.67,Default,,0,0,0,,So, Jayce might be a bit extra,\Nbut he's an icon.
+Dialogue: 0,0:09:33.74,0:09:35.08,Default,,0,0,0,,Everyone has their things.
+Dialogue: 0,0:09:35.16,0:09:39.75,Default,,0,0,0,,One of his things is that he is an actual\Ndemon who tried to kill us.
+Dialogue: 0,0:09:39.83,0:09:42.46,Default,,0,0,0,,Name one friend\Nwho hasn't tried to kill us, Hoagie.
+Dialogue: 0,0:09:42.55,0:09:43.80,Default,,0,0,0,,It's just one mission.
+Dialogue: 0,0:09:43.88,0:09:46.01,Default,,0,0,0,,Daniel. Could use a hand.
+Dialogue: 0,0:09:47.30,0:09:48.68,Default,,0,0,0,,Give me a boost, okay?
+Dialogue: 0,0:09:48.76,0:09:49.89,Default,,0,0,0,,[Jayce grunts]
+Dialogue: 0,0:09:51.85,0:09:52.77,Default,,0,0,0,,Come on up here.
+Dialogue: 0,0:09:53.35,0:09:55.77,Default,,0,0,0,,[Daniel and Jayce grunting]
+Dialogue: 0,0:09:55.85,0:09:58.35,Default,,0,0,0,,Shak, hang tight for a sec with Eye Patch.
+Dialogue: 0,0:09:59.60,0:10:03.27,Default,,0,0,0,,Sure. Why take your sister\Nyou haven't seen in years
+Dialogue: 0,0:10:03.36,0:10:05.53,Default,,0,0,0,,when you could take the dude you just met?
+Dialogue: 0,0:10:06.99,0:10:09.53,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:10:11.37,0:10:14.58,Default,,0,0,0,,You know how to mark out\Na second-level rune path beacon spell?
+Dialogue: 0,0:10:14.66,0:10:15.58,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:10:15.66,0:10:17.45,Default,,0,0,0,,[chuckles] Jay, I'm so sorry.
+Dialogue: 0,0:10:17.54,0:10:19.92,Default,,0,0,0,,I thought you were gonna\Nask me something hard.
+Dialogue: 0,0:10:20.00,0:10:22.21,Default,,0,0,0,,Angle the Ley line at 30. Cool?
+Dialogue: 0,0:10:23.67,0:10:25.88,Default,,0,0,0,,[chalk drawing]
+Dialogue: 0,0:10:27.26,0:10:29.26,Default,,0,0,0,,Your runes are precise.
+Dialogue: 0,0:10:29.34,0:10:31.59,Default,,0,0,0,,Like the original Spellbounds\Nwould've done.
+Dialogue: 0,0:10:31.68,0:10:33.22,Default,,0,0,0,,What does that even mean, Jay?
+Dialogue: 0,0:10:33.30,0:10:36.09,Default,,0,0,0,,I know my magic history,\Nbut I don't know any of this.
+Dialogue: 0,0:10:36.18,0:10:38.18,Default,,0,0,0,,You don't know? [chuckles]
+Dialogue: 0,0:10:38.27,0:10:43.28,Default,,0,0,0,,Look, in the ancient days,\Nbefore Dowsers, there were Spellbounds.
+Dialogue: 0,0:10:43.36,0:10:48.11,Default,,0,0,0,,Mythic heroes who served magic users\Nby finding, protecting, and preserving
+Dialogue: 0,0:10:48.19,0:10:50.32,Default,,0,0,0,,rare magical ingredients.
+Dialogue: 0,0:10:50.40,0:10:51.36,Default,,0,0,0,,Like Trackers?
+Dialogue: 0,0:10:51.45,0:10:54.12,Default,,0,0,0,,Like the early beta version of Trackers.
+Dialogue: 0,0:10:54.20,0:10:55.83,Default,,0,0,0,,Minus our swagger.
+Dialogue: 0,0:10:56.41,0:10:59.29,Default,,0,0,0,,Now, the Spellbounds have faded to myths.
+Dialogue: 0,0:10:59.37,0:11:02.54,Default,,0,0,0,,Someday, even those myths will disappear.
+Dialogue: 0,0:11:02.63,0:11:06.51,Default,,0,0,0,,Wow, I had no idea\Nmy last name had any history to it.
+Dialogue: 0,0:11:06.59,0:11:10.68,Default,,0,0,0,,I bet you're descended from Spellbounds,\Nlike someone with the last name Knight.
+Dialogue: 0,0:11:10.76,0:11:14.97,Default,,0,0,0,,I'm into all that vintage stuff.\NI want those days to come back, you know?
+Dialogue: 0,0:11:15.05,0:11:17.05,Default,,0,0,0,,Huh. I've never thought about it.
+Dialogue: 0,0:11:19.06,0:11:20.10,Default,,0,0,0,,[rocks rumbling]
+Dialogue: 0,0:11:21.89,0:11:23.77,Default,,0,0,0,,-You get used to it.\N-Used to what?
+Dialogue: 0,0:11:23.85,0:11:27.02,Default,,0,0,0,,Being a sidekick\Nand not getting to do the coolest stuff.
+Dialogue: 0,0:11:27.11,0:11:29.49,Default,,0,0,0,,[scoffs] Maybe you get used to it.
+Dialogue: 0,0:11:29.57,0:11:32.74,Default,,0,0,0,,But I'm gonna be great, like my brother.
+Dialogue: 0,0:11:33.53,0:11:34.49,Default,,0,0,0,,[rocks rumbling]
+Dialogue: 0,0:11:35.62,0:11:36.62,Default,,0,0,0,,You see that?
+Dialogue: 0,0:11:37.41,0:11:40.58,Default,,0,0,0,,See what? Are you playing?\NDon't play. I don't play like that.
+Dialogue: 0,0:11:43.04,0:11:45.08,Default,,0,0,0,,Maybe it was nothing. [chuckles]
+Dialogue: 0,0:11:45.17,0:11:46.42,Default,,0,0,0,,[sniffs, oinks]
+Dialogue: 0,0:11:46.50,0:11:48.79,Default,,0,0,0,,Magic nearby. A weird kind.
+Dialogue: 0,0:11:48.88,0:11:50.34,Default,,0,0,0,,[sniffs]
+Dialogue: 0,0:11:50.42,0:11:54.55,Default,,0,0,0,,[groans] Doesn't smell good.\NLike if morning breath had a life.
+Dialogue: 0,0:11:56.22,0:11:58.81,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:12:02.02,0:12:04.02,Default,,0,0,0,,Okay. Got it circled up.
+Dialogue: 0,0:12:04.10,0:12:05.77,Default,,0,0,0,,Hmm. Flawless.
+Dialogue: 0,0:12:08.32,0:12:10.32,Default,,0,0,0,,[mystical music plays]
+Dialogue: 0,0:12:22.96,0:12:24.71,Default,,0,0,0,,[rock cracking]
+Dialogue: 0,0:12:34.01,0:12:37.89,Default,,0,0,0,,Perfect. All we have to do\Nis trigger this…
+Dialogue: 0,0:12:37.97,0:12:39.18,Default,,0,0,0,,[Jayce screams]
+Dialogue: 0,0:12:39.89,0:12:42.73,Default,,0,0,0,,[groans] Ow! Mermaid protection field.
+Dialogue: 0,0:12:43.48,0:12:45.15,Default,,0,0,0,,[grunts, groans]
+Dialogue: 0,0:12:45.23,0:12:46.52,Default,,0,0,0,,No!
+Dialogue: 0,0:12:46.60,0:12:49.94,Default,,0,0,0,,I'm so close.\NI don't have anything that'll cut through.
+Dialogue: 0,0:12:51.28,0:12:52.45,Default,,0,0,0,,Then good thing I do.
+Dialogue: 0,0:12:54.70,0:12:56.66,Default,,0,0,0,,[tense music continues]
+Dialogue: 0,0:13:06.37,0:13:08.04,Default,,0,0,0,,[energy whirring]
+Dialogue: 0,0:13:15.09,0:13:17.68,Default,,0,0,0,,[Jayce] Finally. The Spellbound Temple.
+Dialogue: 0,0:13:18.47,0:13:22.52,Default,,0,0,0,,I've spent my life looking for it,\Nand it's right there. [gasps]
+Dialogue: 0,0:13:22.60,0:13:25.14,Default,,0,0,0,,[grunts] You're\Na very impressive Tracker, man.
+Dialogue: 0,0:13:27.39,0:13:29.85,Default,,0,0,0,,Whatever they are,\Nthey aren't attacking, so maybe…
+Dialogue: 0,0:13:29.94,0:13:30.94,Default,,0,0,0,,[both groan]
+Dialogue: 0,0:13:33.48,0:13:35.15,Default,,0,0,0,,[growls]
+Dialogue: 0,0:13:35.95,0:13:37.70,Default,,0,0,0,,-[metal clanks]\N-[Shakila grunts]
+Dialogue: 0,0:13:37.78,0:13:41.08,Default,,0,0,0,,Ah! Come back if you want more of that.
+Dialogue: 0,0:13:41.58,0:13:42.92,Default,,0,0,0,,[growling]
+Dialogue: 0,0:13:43.49,0:13:46.33,Default,,0,0,0,,It has friends. Of course it has friends.
+Dialogue: 0,0:13:47.04,0:13:49.75,Default,,0,0,0,,[growling]
+Dialogue: 0,0:13:49.83,0:13:50.87,Default,,0,0,0,,[Shakila grunts]
+Dialogue: 0,0:13:50.96,0:13:53.38,Default,,0,0,0,,-[growls]\N-[Shakila yelps]
+Dialogue: 0,0:13:53.46,0:13:55.75,Default,,0,0,0,,-[growling]\N-[yelps]
+Dialogue: 0,0:13:56.26,0:13:58.68,Default,,0,0,0,,[growling, roaring]
+Dialogue: 0,0:14:00.76,0:14:02.26,Default,,0,0,0,,[Jayce grunting]
+Dialogue: 0,0:14:02.35,0:14:04.94,Default,,0,0,0,,-[growling]\N-[Daniel grunting]
+Dialogue: 0,0:14:08.69,0:14:11.32,Default,,0,0,0,,You still have\Ngreat timing, bro. [chuckles]
+Dialogue: 0,0:14:11.40,0:14:13.90,Default,,0,0,0,,We should head back to the boat\Nbefore there's a…
+Dialogue: 0,0:14:14.61,0:14:16.86,Default,,0,0,0,,[growling]
+Dialogue: 0,0:14:16.94,0:14:18.98,Default,,0,0,0,,…monster stampede!
+Dialogue: 0,0:14:20.32,0:14:22.91,Default,,0,0,0,,-[tense music plays]\N-[Hoagie panting]
+Dialogue: 0,0:14:24.95,0:14:27.62,Default,,0,0,0,,What did you do\Nto upset the nice amphibian things?
+Dialogue: 0,0:14:27.71,0:14:28.84,Default,,0,0,0,,Don't blame us.
+Dialogue: 0,0:14:28.91,0:14:31.04,Default,,0,0,0,,Maybe if you two hadn't taken forever.
+Dialogue: 0,0:14:31.13,0:14:33.76,Default,,0,0,0,,Or taken us\Nto this dumb island in the first place.
+Dialogue: 0,0:14:33.84,0:14:36.05,Default,,0,0,0,,I hope the dumb coffer is worth it.
+Dialogue: 0,0:14:36.13,0:14:38.01,Default,,0,0,0,,-[Shakila panting]\N-It is. Trust me.
+Dialogue: 0,0:14:38.09,0:14:40.51,Default,,0,0,0,,Wait, we're still doing your dumb mission?
+Dialogue: 0,0:14:40.59,0:14:43.38,Default,,0,0,0,,What about my mission?\NThe "don't die" mission.
+Dialogue: 0,0:14:43.47,0:14:45.93,Default,,0,0,0,,-[all panting]\N-[growingl]
+Dialogue: 0,0:14:48.10,0:14:49.35,Default,,0,0,0,,[Hoagie and Daniel grunt]
+Dialogue: 0,0:14:49.44,0:14:52.03,Default,,0,0,0,,[growling]
+Dialogue: 0,0:14:55.15,0:14:56.36,Default,,0,0,0,,[panting]
+Dialogue: 0,0:14:57.44,0:14:59.44,Default,,0,0,0,,[growling]
+Dialogue: 0,0:15:01.82,0:15:02.99,Default,,0,0,0,,We're almost there.
+Dialogue: 0,0:15:03.07,0:15:05.28,Default,,0,0,0,,We can use\Nthe Spellbound Temple for cover.
+Dialogue: 0,0:15:05.37,0:15:07.04,Default,,0,0,0,,[growling]
+Dialogue: 0,0:15:09.33,0:15:10.37,Default,,0,0,0,,What are they doing?
+Dialogue: 0,0:15:10.92,0:15:13.01,Default,,0,0,0,,[growling]
+Dialogue: 0,0:15:14.92,0:15:18.13,Default,,0,0,0,,I don't know, but I liked it better\Nwhen they were attacking.
+Dialogue: 0,0:15:18.21,0:15:22.42,Default,,0,0,0,,The Temple up there is a powerful place.\NMaybe the magic keeps them away.
+Dialogue: 0,0:15:22.51,0:15:24.39,Default,,0,0,0,,At least we're out of danger.
+Dialogue: 0,0:15:24.97,0:15:26.85,Default,,0,0,0,,What-- Earthquake!
+Dialogue: 0,0:15:26.93,0:15:29.89,Default,,0,0,0,,No. This hill's the only thing shaking.
+Dialogue: 0,0:15:33.48,0:15:36.23,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:15:36.32,0:15:39.99,Default,,0,0,0,,I think our little friends were afraid\Nof waking up their mom.
+Dialogue: 0,0:15:40.07,0:15:43.70,Default,,0,0,0,,I really wish you'd all\Ntake my "not dying" plans seriously.
+Dialogue: 0,0:15:43.78,0:15:46.20,Default,,0,0,0,,-[growls]\N-[Hoagie screams]
+Dialogue: 0,0:15:46.28,0:15:49.16,Default,,0,0,0,,[all scream]
+Dialogue: 0,0:15:49.24,0:15:52.16,Default,,0,0,0,,-[both grunt]\N-[Jayce] Climb. The Temple will be safe.
+Dialogue: 0,0:15:52.87,0:15:54.29,Default,,0,0,0,,[Shakila grunts]
+Dialogue: 0,0:15:54.38,0:15:57.09,Default,,0,0,0,,[heavy breathing, grunting]
+Dialogue: 0,0:15:57.17,0:16:01.09,Default,,0,0,0,,[sighs] I get it. I'm grouchy\Nwhen someone wakes me up, too.
+Dialogue: 0,0:16:01.17,0:16:04.76,Default,,0,0,0,,[roars]
+Dialogue: 0,0:16:04.84,0:16:07.72,Default,,0,0,0,,-[both scream]\N-[roars]
+Dialogue: 0,0:16:08.93,0:16:10.93,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:11.43,0:16:12.47,Default,,0,0,0,,[Daniel] Who--
+Dialogue: 0,0:16:13.44,0:16:15.28,Default,,0,0,0,,[Jayce] Come on!
+Dialogue: 0,0:16:15.35,0:16:18.69,Default,,0,0,0,,-[panting]\N-You saved my life.
+Dialogue: 0,0:16:20.36,0:16:23.11,Default,,0,0,0,,[panting] I owed you one. Just one.
+Dialogue: 0,0:16:23.20,0:16:25.41,Default,,0,0,0,,[Amphibeast growling]
+Dialogue: 0,0:16:27.41,0:16:30.71,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:16:30.79,0:16:32.58,Default,,0,0,0,,Come on. We got to help them!
+Dialogue: 0,0:16:33.37,0:16:34.20,Default,,0,0,0,,Jayce.
+Dialogue: 0,0:16:35.17,0:16:37.17,Default,,0,0,0,,[Amphibeast heavy breathing]
+Dialogue: 0,0:16:38.38,0:16:41.51,Default,,0,0,0,,[Amphibeast grunting]
+Dialogue: 0,0:16:41.59,0:16:42.72,Default,,0,0,0,,[sneezes]
+Dialogue: 0,0:16:46.47,0:16:48.26,Default,,0,0,0,,[both sigh]
+Dialogue: 0,0:16:49.18,0:16:50.60,Default,,0,0,0,,[roars, grunts]
+Dialogue: 0,0:16:52.18,0:16:56.35,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:16:56.44,0:16:58.11,Default,,0,0,0,,[Hoagie pants, yelps]
+Dialogue: 0,0:17:01.61,0:17:02.78,Default,,0,0,0,,[hisses]
+Dialogue: 0,0:17:02.86,0:17:05.74,Default,,0,0,0,,What are you doing? Make a shield or…
+Dialogue: 0,0:17:06.53,0:17:08.45,Default,,0,0,0,,[Amphibeast roaring]
+Dialogue: 0,0:17:09.83,0:17:11.42,Default,,0,0,0,,[screams]
+Dialogue: 0,0:17:12.12,0:17:16.79,Default,,0,0,0,,[roars, grunts]
+Dialogue: 0,0:17:17.54,0:17:18.62,Default,,0,0,0,,-Yes!\N-[panting]
+Dialogue: 0,0:17:18.71,0:17:20.50,Default,,0,0,0,,Go, Shak! Go, Shak!
+Dialogue: 0,0:17:22.13,0:17:25.01,Default,,0,0,0,,[Amphibeast growling]
+Dialogue: 0,0:17:25.09,0:17:27.09,Default,,0,0,0,,[tense music continues]
+Dialogue: 0,0:17:28.05,0:17:30.18,Default,,0,0,0,,Okay, that is straight-up gross.
+Dialogue: 0,0:17:32.14,0:17:34.14,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:17:35.93,0:17:37.81,Default,,0,0,0,,[Amphibeast grunts]
+Dialogue: 0,0:17:37.90,0:17:38.78,Default,,0,0,0,,[Shakila grunts]
+Dialogue: 0,0:17:39.98,0:17:41.36,Default,,0,0,0,,[Amphibeast roaring]
+Dialogue: 0,0:17:41.44,0:17:43.07,Default,,0,0,0,,[Hoagie shudders]
+Dialogue: 0,0:17:44.23,0:17:46.15,Default,,0,0,0,,[grunts, snorts]
+Dialogue: 0,0:17:46.24,0:17:47.49,Default,,0,0,0,,-[Shakila screams]\N-[gasps]
+Dialogue: 0,0:17:50.49,0:17:53.95,Default,,0,0,0,,Jayce, they need us.\NWe can get down the slope on that side.
+Dialogue: 0,0:17:54.04,0:17:57.25,Default,,0,0,0,,After all these years, all that searching.
+Dialogue: 0,0:17:57.87,0:17:59.91,Default,,0,0,0,,[majestic music plays]
+Dialogue: 0,0:18:04.59,0:18:06.01,Default,,0,0,0,,I'm finally here.
+Dialogue: 0,0:18:06.59,0:18:10.30,Default,,0,0,0,,Yeah, great.\NBut my friend, your sister. Let's go.
+Dialogue: 0,0:18:10.39,0:18:12.39,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:18:16.14,0:18:17.89,Default,,0,0,0,,Jayce! No!
+Dialogue: 0,0:18:19.56,0:18:21.44,Default,,0,0,0,,-[electricity sparks]\N-[Daniel screams]
+Dialogue: 0,0:18:23.44,0:18:25.23,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:25.78,0:18:29.78,Default,,0,0,0,,Chain scale's never done that before.\NIt would've killed you if you touched it.
+Dialogue: 0,0:18:31.91,0:18:34.91,Default,,0,0,0,,Yes. I still need one more key.
+Dialogue: 0,0:18:35.45,0:18:38.37,Default,,0,0,0,,Come on.\NWe can't mess with this any longer.
+Dialogue: 0,0:18:38.46,0:18:39.67,Default,,0,0,0,,They need our help.
+Dialogue: 0,0:18:41.54,0:18:46.75,Default,,0,0,0,,The power of the coffer\Nwill restart a new Golden Age of Magic.
+Dialogue: 0,0:18:46.84,0:18:50.55,Default,,0,0,0,,I know your mission's a big deal,\Nbut so is your sister's life.
+Dialogue: 0,0:18:53.85,0:18:56.77,Default,,0,0,0,,-[growling]\N-[gasps, grunts]
+Dialogue: 0,0:18:56.85,0:18:58.69,Default,,0,0,0,,[growling]
+Dialogue: 0,0:18:58.77,0:19:01.11,Default,,0,0,0,,[Jayce whistles, grunts]
+Dialogue: 0,0:19:03.52,0:19:04.60,Default,,0,0,0,,Took you long enough.
+Dialogue: 0,0:19:04.69,0:19:07.99,Default,,0,0,0,,[growling]
+Dialogue: 0,0:19:08.07,0:19:10.24,Default,,0,0,0,,[Daniel grunting]
+Dialogue: 0,0:19:15.03,0:19:16.99,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:19:17.08,0:19:18.33,Default,,0,0,0,,Get back to the ship!
+Dialogue: 0,0:19:18.41,0:19:20.33,Default,,0,0,0,,[Amphibeast roaring]
+Dialogue: 0,0:19:23.29,0:19:24.96,Default,,0,0,0,,Did you get what you wanted?
+Dialogue: 0,0:19:25.04,0:19:27.59,Default,,0,0,0,,I learned what I needed for now.\NDaniel was right.
+Dialogue: 0,0:19:27.67,0:19:30.17,Default,,0,0,0,,Protecting you is more important\Nthan the coffer.
+Dialogue: 0,0:19:31.26,0:19:32.68,Default,,0,0,0,,[Jayce and Shakila grunt]
+Dialogue: 0,0:19:36.10,0:19:37.31,Default,,0,0,0,,[roars]
+Dialogue: 0,0:19:38.77,0:19:42.90,Default,,0,0,0,,-[roars]\N-[Daniel grunts]
+Dialogue: 0,0:19:44.94,0:19:46.94,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:51.32,0:19:53.24,Default,,0,0,0,,[roars]
+Dialogue: 0,0:19:57.12,0:19:57.95,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:58.62,0:19:59.45,Default,,0,0,0,,[groans]
+Dialogue: 0,0:20:00.04,0:20:01.42,Default,,0,0,0,,Yes!
+Dialogue: 0,0:20:01.50,0:20:05.84,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:20:10.71,0:20:12.21,Default,,0,0,0,,[Jayce pants]
+Dialogue: 0,0:20:12.30,0:20:13.68,Default,,0,0,0,,Wait, where's Shak?
+Dialogue: 0,0:20:13.76,0:20:15.68,Default,,0,0,0,,Hey! Wait for me!
+Dialogue: 0,0:20:16.68,0:20:20.18,Default,,0,0,0,,[growls, roars]
+Dialogue: 0,0:20:23.14,0:20:25.64,Default,,0,0,0,,[Shakila grunts]
+Dialogue: 0,0:20:26.23,0:20:27.19,Default,,0,0,0,,[groans]
+Dialogue: 0,0:20:28.36,0:20:31.95,Default,,0,0,0,,[Amphibeast roars]
+Dialogue: 0,0:20:32.03,0:20:35.33,Default,,0,0,0,,Ah! In your gross, limb-regrowing face.
+Dialogue: 0,0:20:35.41,0:20:38.54,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:20:44.46,0:20:47.21,Default,,0,0,0,,Told you we should have\Njust gone back to New York.
+Dialogue: 0,0:20:47.29,0:20:50.38,Default,,0,0,0,,Spellbound. Thanks. Are you okay?
+Dialogue: 0,0:20:50.46,0:20:54.13,Default,,0,0,0,,You searched for that Coffer\Nof the Spellbounds for a long time, huh?
+Dialogue: 0,0:20:54.63,0:20:56.76,Default,,0,0,0,,Oh. I don't just want it. I need it.
+Dialogue: 0,0:20:57.34,0:21:01.55,Default,,0,0,0,,The ancient power inside the coffer won't\Njust restart the Golden Age of Magic.
+Dialogue: 0,0:21:01.64,0:21:04.94,Default,,0,0,0,,It's also the only power\Nthat can make me normal again.
+Dialogue: 0,0:21:05.02,0:21:06.94,Default,,0,0,0,,[tense music continues]
+Dialogue: 0,0:21:09.65,0:21:11.86,Default,,0,0,0,,Luckily, I have a real Spellbound
+Dialogue: 0,0:21:11.94,0:21:14.86,Default,,0,0,0,,to help me get\Nthe final keys I need for the coffer.
+Dialogue: 0,0:21:14.95,0:21:17.91,Default,,0,0,0,,And I will get it. One day.
+Dialogue: 0,0:21:17.99,0:21:20.74,Default,,0,0,0,,But for now,\Nlet's get you your Untrackable.
+Dialogue: 0,0:21:21.58,0:21:24.50,Default,,0,0,0,,See? It's still all gonna work out fine.
+Dialogue: 0,0:21:24.58,0:21:26.75,Default,,0,0,0,,[waves breaking]
+Dialogue: 0,0:21:29.71,0:21:31.50,Default,,0,0,0,,[Shakila] Where did it go?
+Dialogue: 0,0:21:35.47,0:21:36.93,Default,,0,0,0,,[growling]
+Dialogue: 0,0:21:37.01,0:21:38.18,Default,,0,0,0,,Guess it can swim.
+Dialogue: 0,0:21:38.26,0:21:40.18,Default,,0,0,0,,[Amphibeast growling]
+Dialogue: 0,0:21:42.56,0:21:43.52,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:21:43.60,0:21:46.19,Default,,0,0,0,,[grunts, growls]
+Dialogue: 0,0:21:46.27,0:21:48.48,Default,,0,0,0,,Is this working out fine, Daniel?
+Dialogue: 0,0:21:48.56,0:21:50.81,Default,,0,0,0,,[screams] Is this working out fine?
+Dialogue: 0,0:21:51.32,0:21:53.57,Default,,0,0,0,,[closing theme music plays]
+Dialogue: 0,0:22:23.56,0:22:25.27,Default,,0,0,0,,[closing theme music ends]
+Dialogue: 0,0:22:25.35,0:22:28.85,Default,,0,0,0,,[robot whirring]
